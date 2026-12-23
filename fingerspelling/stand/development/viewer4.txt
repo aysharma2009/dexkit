@@ -1,0 +1,35 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>DexKit / Open stand 04</title><style>body{margin:0;background:#f4f7f9;color:#183548;font:15px system-ui}canvas{display:block;width:100vw;height:100dvh;touch-action:none}header,footer{position:fixed;left:4vw;max-width:92vw}header{top:3vh}footer{bottom:3vh}b{letter-spacing:2px;color:#007976}h1{font-size:26px;margin:4px 0}button{cursor:pointer;border:1px solid #bdccd4;border-radius:22px;padding:10px 14px;background:white;color:inherit;margin:2px}button.active{background:#16465b;color:white}p{background:#f4f7f9df;padding:5px;width:fit-content;max-width:320px}@media(max-width:750px){h1{font-size:18px}p{font-size:12px}button{padding:7px}}</style>
+<canvas id="cv"></canvas><header><b>DEXKIT &nbsp; / &nbsp; S04</b><h1>Three rounded feet</h1><div id="controls"></div></header><footer><p id="note"></p>Drag to orbit � Scroll to zoom � Double-click to reset</footer>
+<script>
+const meta=META,raw=atob('PAYLOAD'),bytes=new Uint8Array(raw.length);for(let i=0;i<bytes.length;i++)bytes[i]=raw.charCodeAt(i)
+const data=new Float32Array(bytes.buffer),gl=cv.getContext('webgl2',{antialias:true})
+let a,b,z,span,mode,view
+const presets=[['Full hand',2.45,.2,270,690,0,'Three flat soles mount to the lower shell.'],['Drive',.28,.05,60,320,0,'24.2 mm nominal pulley clearance above the table.'],['Side',1.35,.1,85,265,0,'Two screws per side. Insert dimensions are provisional.'],['Feet',.6,.36,68,310,2,'Left and right are mirrored. The third faces away from the servo.'],['Soles',0,-1.57,45,345,2,'Full contact faces. Use equal-thickness non-slip sheet.'],['Inside',.44,.12,155,434,1,'Shell hidden. Internal geometry is illustrative.']]
+let prog
+if(gl){
+prog=gl.createProgram()
+function shader(type,src){let sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));gl.attachShader(prog,sh)}
+shader(gl.VERTEX_SHADER,`#version 300 es
+layout(location=0) in vec3 pos;uniform vec4 rot;uniform vec3 box;out vec3 v;
+void main(){float d=dot(pos.xy,rot.yx);float h=pos.z-box.z;v=vec3(pos.x*rot.x-pos.y*rot.y,h*rot.z+d*rot.w,h*rot.w-d*rot.z);gl_Position=vec4(v.xy*box.xy,-v.z/1200.,1.);}`)
+shader(gl.FRAGMENT_SHADER,`#version 300 es
+precision highp float;in vec3 v;uniform vec3 color;out vec4 frag;
+void main(){vec3 n=normalize(cross(dFdx(v),dFdy(v)));frag=vec4(color*(.52+.55*max(0.,dot(n,vec3(-.43,.71,.56)))),1.);}`)
+gl.linkProgram(prog);gl.useProgram(prog);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.FLOAT,false,0,0);gl.enable(gl.DEPTH_TEST);gl.clearColor(.957,.969,.977,1)
+}
+function draw(){
+let w=cv.width=Math.round(innerWidth*devicePixelRatio),h=cv.height=Math.round(innerHeight*devicePixelRatio),s=Math.min(w,h)/span
+if(!gl){note.textContent='WebGL 2 unavailable. Open the included overview image.';return}
+gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT)
+let loc=k=>gl.getUniformLocation(prog,k)
+gl.uniform4f(loc('rot'),Math.cos(a),Math.sin(a),Math.cos(b),Math.sin(b));gl.uniform3f(loc('box'),2*s/w,2*s/h,z)
+let i=0
+for(let [k,c,n] of meta){
+if(mode===0||mode===1&&!['B0','B1'].includes(k)||mode===2&&['Left','Right','Front'].includes(k)){
+gl.uniform3fv(loc('color'),c.match(/../g).map(x=>parseInt(x,16)/255));gl.drawArrays(gl.TRIANGLES,i,3*n)}
+i+=3*n}}
+function select(i){view=i;let name,desc;[name,a,b,z,span,mode,desc]=presets[i];note.textContent=desc;[...controls.children].forEach((x,j)=>x.className=i===j?'active':'');draw()}
+presets.forEach(([name],i)=>{let btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>select(i);controls.append(btn)})
+cv.onpointerdown=e=>cv.setPointerCapture(e.pointerId);cv.onpointermove=e=>{if(cv.hasPointerCapture(e.pointerId)){a+=e.movementX*.009;b=Math.min(1.57,Math.max(-1.57,b+e.movementY*.009));draw()}}
+cv.onwheel=e=>{e.preventDefault();span=Math.min(1500,Math.max(50,span*Math.exp(.001*e.deltaY)));draw()};cv.ondblclick=()=>select(view);window.onresize=draw;select(0)
+</script>

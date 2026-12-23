@@ -1,0 +1,40 @@
+# Run in FreeCAD to create smooth solids and export a second STEP via File > Export.
+import FreeCAD as App, Part, math
+V=App.Vector
+doc=App.newDocument("OpenStand")
+rise=34.0
+deck=10.0
+cap=5.0
+def rounded(w,h,t,r,x,z):
+ b=Part.makeBox(w,h,t,V(x-w/2,-h/2,z))
+ return b.makeFillet(r,[e for e in b.Edges if e.BoundBox.ZLength>t-.01])
+def drill(b,x,y,r):
+ return b.cut(Part.makeCylinder(r,200,V(x,y,-1)))
+def add(b,name,color):
+ assert b.isValid() and len(b.Solids)==1
+ obj=doc.addObject('Part::Feature',name)
+ obj.Shape=b
+ obj.ViewObject.ShapeColor=color
+floor=rounded(210,190,deck,28,0,0)
+yoke=rounded(148,102,cap,15,0,deck+rise)
+yoke=drill(yoke,0,0,42.25).cut(Part.makeBox(68,60,200,V(-34,-60,-1)))
+for a in [90,210,330]:
+ t=math.radians(a)
+ yoke=drill(yoke,45.45*math.cos(t),45.45*math.sin(t),1.2)
+for s in [-1,1]:
+ x=s*62
+ def wire(w,h,r,c,z):
+  part=rounded(w,h,1,r,c,z)
+  return min(part.Faces,key=lambda f:f.CenterOfMass.z).OuterWire
+ # Smooth loft alternative to the faceted STL feet. Same top, bottom extents and bolt axes.
+ leg=Part.makeLoft([wire(28.7,64,10,x+s*4.35,deck),wire(20,40,7,x,deck+rise)],True,True)
+ for y in [-10,10]:
+  floor=drill(floor,x,y,2.25)
+  yoke=drill(yoke,x,y,2.25)
+  leg=drill(leg,x,y,2.25)
+ add(leg,'Left' if s<0 else 'Right',(0.59,0.70,0.75))
+add(floor,'Deck',(0.27,0.38,0.46))
+add(yoke,'Yoke',(0.10,0.52,0.53))
+doc.recompute()
+Gui.activeDocument().activeView().viewAxonometric()
+Gui.activeDocument().activeView().fitAll()

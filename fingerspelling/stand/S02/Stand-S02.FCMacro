@@ -1,0 +1,38 @@
+# Smooth CAD alternative. Run as a macro in FreeCAD and export the desired solids.
+import FreeCAD as App, Part, math
+V=App.Vector
+doc=App.newDocument('S02')
+def rr(w,h,t,r,x,z):
+ box=Part.makeBox(w,h,t,V(x-w/2,-h/2,z))
+ return box.makeFillet(r,[e for e in box.Edges if e.BoundBox.ZLength>t-.01])
+def hole(b,x,y,r):
+ return b.cut(Part.makeCylinder(r,400,V(x,y,-1)))
+def add(b,name,color):
+ for x in [-68,68]:
+  for y in [-23,23]:
+   if b.BoundBox.XMin<x<b.BoundBox.XMax:b=hole(b,x,y,3.4)
+ assert b.isValid() and len(b.Solids)==1
+ obj=doc.addObject('Part::Feature',name)
+ obj.Shape=b
+ obj.ViewObject.ShapeColor=color
+deck=rr(278,244,10,33,0,0)
+for x in (-121,121):
+ for y in (-88,88):deck=hole(deck,x,y,4.5)
+add(deck,'Deck',(.27,.38,.46))
+yoke=hole(rr(216,150,5,20,0,44),0,0,42.25).cut(Part.makeBox(68,90,80,V(-34,-90,0)))
+for a in [90,210,330]:
+ t=math.radians(a)
+ yoke=hole(yoke,45.45*math.cos(t),45.45*math.sin(t),1.2)
+add(yoke,'Yoke',(.10,.52,.53))
+def wire(w,h,r,c,z):
+ b=rr(w,h,1,r,c,z)
+ return min(b.Faces,key=lambda f:f.CenterOfMass.z).OuterWire
+for s,name in [(-1,'Left'),(1,'Right')]:
+ add(rr(56,146,34,14,s*80,10),name+'Shoe',(.59,.70,.75))
+ a=wire(52.75,148,16,s*78.375,49)
+ b=wire(30,76,9,s*67,310)
+ add(Part.makeLoft([a,b],True,True),name,(.59,.70,.75))
+add(hole(rr(168,124,20,30,0,310),0,0,49.2),'Collar',(.1,.52,.53))
+doc.recompute()
+Gui.activeDocument().activeView().viewAxonometric()
+Gui.activeDocument().activeView().fitAll()
