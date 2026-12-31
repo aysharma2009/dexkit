@@ -1,0 +1,8 @@
+Bound on lateral angle 1.7185932418595864 minimum index z -41.75192963189469 minimum separation without 10 22.808070368105312
+Only B and F survive ring/pinky bound. F requires 4 and 10. B requires 10.
+All 1023 masks meet their analytical raw bounds using pooled poses
+26376 seed optimizations, checked bounds, inactivity, dense winners and seed labels
+All 1430 letter poses reproduced exactly with current mask including signatures and separate margins
+Nested rankings verified, all 55 candidates, R10 distances and directed exclusivity checked
+Verified 260 model vectors with 10 coefficient columns. 18 unique stage-letter successes
+SHA256 2eef7d82f68e866bbe88d7f17ad7aa9014cae754bef62e778132a8d4f388bbea
