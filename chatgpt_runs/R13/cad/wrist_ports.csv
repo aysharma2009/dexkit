@@ -1,0 +1,13 @@
+id,face,port,action,original_function,target,variant,task,manual_slot,verified_port,IN1,OUT_knot,tube_angle_XZ_deg,bite_count,IN1_to_knot_mm
+1,Palm,P1,REDESIGN,Pinky curl,Pinky inward,2,Aim the pinky toward the ring. Start at the outer palm and finish on the ring side of the pinky.,[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],5.3 mm thumbward,4.2 mm thumbward,10.8794,5,57.15
+3,Palm,P2,REDESIGN,Ring curl,Ring inward,4,Follow the palm side of the ring finger toward the middle finger.,[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],0.7 mm thumbward,center,4.7303,5,57.15
+5,Palm,P3,REDESIGN,Middle curl,Middle curl,2,Follow the middle finger on the palm face.,[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],0.7 mm pinkyward,1.6 mm pinkyward,0.5066,6,69.85
+7,Palm,P4,REDESIGN,Index curl,Index curl,1,Follow the palm side of the index.,[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],0.9 mm pinkyward,1.5 mm pinkyward,-2.9963,5,57.15
+9,Palm,P5,KEEP,Second thumb line,Thumb sweep,0,Use the inner thumb pad for sweep. Turn toward the wrist before the index tube.,[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],6.3 mm pinkyward,4.3 mm pinkyward,-33.3509,4,44.45
+11,Palm,P6,REDESIGN,Thumb curl,Thumb curl,1,"Use the outer thumb pad for curl, away from the sweep line.",[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],3.8 mm thumbward,4.0 mm thumbward,-31.3067,4,44.45
+10,Back,D1,LEAVE UNSTRUNG,Pinky back pull,Empty,,Store the original line intact and leave this channel empty.,[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],,,,0,
+2,Back,D2,LEAVE UNSTRUNG,Original role unknown,Empty,,Store the original line intact and leave this channel empty.,[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],,,,0,
+6,Back,D3,LEAVE UNSTRUNG,Dorsal spread,Empty,,Store the original line intact and leave this channel empty.,[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],,,,0,
+8,Back,D4,REDESIGN,Ring side pull,Middle return,1,Move the ring-side pull to the back of the middle finger. Start on the index side and approach the center.,[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],6.3 mm thumbward,1.0 mm thumbward,1.074,6,69.85
+4,Back,D5,REDESIGN,Index back pull,Index diagonal,4,Stay on the index finger. Follow its middle-facing edge and keep the web free.,[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],6.4 mm pinkyward,5.1 mm pinkyward,-5.2383,5,57.15
+0,Back,D6,LEAVE UNSTRUNG,Original role unknown,Empty,,Store the original line intact and leave this channel empty.,[UNKNOWN / VERIFY ON HAND],[UNKNOWN / VERIFY ON HAND],,,,0,

@@ -1,0 +1,71 @@
+{
+  "sha256": {
+    "verified_motor_map.json": "ceb31cf9c03c251307658333c8103b0467da04eb16ff35b61e20d8b6fc05c169",
+    "TRUE_MAP_ablation_10to1.csv": "30740147075a1cf9b623783b47e7d897a11165ee284793d8767efc1630300bef",
+    "inventory.csv": "7b83dfdc0320dd2b7969248a9f0869a95442a071d711abfb6990b49f34970a65",
+    "Hand_Front.png": "c438faf0ee1294638828d2566511870f6d0e6998e96dab2d19f0d7ccd8ed8e91",
+    "Hand_Back.png": "9c13ab04f32223a437ee6b08ade78664ed430d2c9cfc16d777a4d008616fd5dd",
+    "DexKit_1.1_Hand_Fab.pdf": "1289ec67db7bd1bcaf447012129d255d0979d74f94442c90e0cd180ca223ecb9",
+    "DexKit_1.4_Inner_Forearm.pdf": "acbccb2decc113c1e6794f7adbc93818053fdc0713606f840812224b523dbf0e",
+    "../RESEARCH-LOG.md": "affa54f237d93c2e0044054738fa2ae71e4b09983cccfeb89faeee261fef9541",
+    "../R07/refine.csv": "737f563196cf4ffc64765f63c78122860859bf6ef90c37005f8f1a05c3282848",
+    "../R07/R08/README.md": "b00b89b51f715f3ec7870e608f4fbe0311029f94e6a82a9428101a765670b1da",
+    "../R09/RESULTS.md": "71317b6214b043ace97b69f66f4759d2137dff688e097cea38f33c4d0b3c4e63",
+    "../R10/RESULTS.md": "b568306bc2b3fa79074a238354bcd8b80ee8cab6e834817fa9255e9dee9e12da",
+    "../R11_HW10/README.md": "91f3c3ee4ea74c6440db82a001ca00873bee5506ab35726f4fd313ed8b8d0a05",
+    "../R12/cad/routes.py": "5f3525894a8a5a1dd953e4c1c4ae99e74cf74277fe8f8b621189b2dac923221f",
+    "../R12/sim/model.hpp": "bc539931338cafa001e745446ff971cb6c3ebf4171ef411ee884cc6dd17b9188",
+    "../R12/sim/summary.csv": "9aec5ebd033b87bd41ccc9b4570dd01589e0d03d2b8c07b866d7d788285b8cc0",
+    "../R12/sim/isolation_summary.csv": "b2654f1716a544ec1aea075c99b7a985471d4516be2da2446dc3743a2bf84ee7",
+    "cad/reference/Hand Surface with Wrist Mount v2 v2.step": "fdc7a97fa26b8500cd836245bee445fe3ad5c0910a41056e33d3fee699522b76"
+  },
+  "bench_only": {
+    "rows": 70,
+    "status_OK": 70,
+    "letters": [
+      "B",
+      "D",
+      "F",
+      "I",
+      "O",
+      "S",
+      "V"
+    ],
+    "max_abs_raw_load": 252,
+    "historical_bans": [
+      0,
+      2
+    ],
+    "over50ticks": 13,
+    "commanded": {
+      "0": 0,
+      "1": 24,
+      "2": 0,
+      "3": 35,
+      "4": 0,
+      "5": 32,
+      "6": 3,
+      "7": 36,
+      "8": 0,
+      "9": 20,
+      "10": 4,
+      "11": 70
+    },
+    "S_ids_6_5": [
+      [
+        1,
+        3,
+        5,
+        7,
+        11
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        11
+      ]
+    ]
+  }
+}

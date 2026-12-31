@@ -1,0 +1,6 @@
+All 4095 nonempty masks have screening rows. 528 unique CAD designs, 44 per count, cleared the unloaded centerline checks.
+2 screening starts per letter, 12 nominal finalist starts and 3 at each of 14 off-nominal settings. Baseline, 48 ranked finalists and 11 diagnostic controls have full budgets.
+35,280 primary cell assessments checked for signs, masks, orientation, bend floor and frozen fallback. 22385 failed rows retained.
+All 13 comparison rows match the 312 letter records. M/N threshold stress at 6 mm yields 18 upright and 22 pitch-aware distinct targets.
+STEP imported with two original solids and eight extra edges. Verified 120 labels and all 6.35 mm hole intervals.
+Verified 14 pages, six 300 dpi images, all eight route cards, bridge marks and local report links. No hardware access.
