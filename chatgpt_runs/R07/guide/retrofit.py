@@ -1,0 +1,58 @@
+exec(open('build.py').read().split('start(1,')[0])
+def header(n,title):
+ start(n,title)
+ d.rectangle((710,15,1499,78),fill=bg)
+ txt(1130,35,'RETROFIT   /   0'+str(n),24,teal,1)
+def line(p,c=orange,w=10):d.line(p,c,w,joint='curve')
+def arrow(x,y,X,Y):
+ line([(x,y),(X,Y)],orange,8)
+ d.polygon([(X,Y),(X-16,Y-26),(X+16,Y-26)],orange)
+def rect(a,c):d.rounded_rectangle(a,12,fill=c,outline=navy,width=3)
+header(1,'Keep the existing hand intact')
+add('hand39-0.jpg',48,190,580)
+txt(48,760,'Manual example  /  fabrication guide, page 39',25,navy,1)
+txt(48,819,'The original cord runs under the fabric.\nThe tube is glued near the finger base.\nLeave the stitches, knots and tubes alone.',31)
+note(194,'01    Choose one test hand','Leave the other hand unchanged. Disconnect power.\nIf the outer glove slides off freely, remove it.\nKeep the fitted textile skin in place.',teal,755)
+note(420,'02    Check the pinky first','Support the wrist. Check for slack in the original\nlines and free movement with a light touch. Stop\nif a line tightens or the finger resists.',teal,755)
+note(665,'03    Collect four items','•  A soft spare glove finger or fabric finger cot\n•  Smooth, visible, nonstretch cord\n•  Soft ribbon for six small loops\n•  Needle and thread for the spare fabric only',teal,755)
+txt(50,1082,'No motor changes. No holes in the hand. No glue. Keep all 12 drives installed and unpowered.',30,orange,1)
+header(2,'Make a slip-on pinky guide off the hand')
+for x in [241,660]:
+ d.rounded_rectangle((x-104,295,x+104,865),100,fill='#d2e4e1',outline=teal,width=4)
+ d.rectangle((x-104,720,x+104,869),fill='#d2e4e1')
+ line([(x-104,700),(x-104,870),(x+104,870),(x+104,700)],teal,4)
+ for y in range(337,862,25):line([(x,y),(x,y+10)],navy,2)
+ for y in [371,570,793]:
+  for X in [x,x-49]:
+   rect((X-19,y-12,X+19,y+12),'#ffda90')
+ if x==241:
+  line([(x,370),(x,948)])
+ else:line([(x-49,370),(x-49,948)])
+ for y in [570,793]:
+  X=x if x==241 else x-49
+  line([(X-15,y),(X+15,y)],navy,6)
+ X=x if x==241 else x-49
+ d.ellipse((X-12,359,X+12,383),fill=orange)
+ arrow(X,913,X,971)
+txt(128,202,'A   Centered',32,teal,1);txt(513,202,'B   Offset inward',32,teal,1)
+txt(46,500,'Ring\nside',23,navy,1);txt(458,500,'Ring\nside',23,navy,1)
+txt(105,994,'Pull toward wrist',29);txt(505,994,'Pull toward wrist',29)
+note(210,'1    Fit and mark','Slip the empty cap onto the pinky. Mark the palm\ncenterline and the edge facing the ring finger.\nRemove the cap before sewing.',teal,853)
+note(452,'2    Sew two rows','Put row A on the centerline. Put B halfway from\nthe centerline to the ring-side edge. Each row\ngets a tip loop, a middle loop and a base loop.\nKeep the cap opening clear.',teal,853)
+note(737,'3    Thread one row at a time','Tie the cord to the tip loop. Slide it through the\nmiddle and base loops. Leave enough free cord\nto pull by hand past the wrist. Check that it slides.',teal,853)
+txt(53,1095,'Palm view. Mirror the diagram if your ring finger is on the right. Loop positions are trial choices.',28,orange,1)
+header(3,'Compare the two routes on the same pinky')
+add('palm.png',18,155,716)
+line([(582,406),(567,509),(550,626),(509,771),(480,945),(467,1075)],orange,10)
+for x,y in [(582,406),(567,509),(550,626)]:rect((x-15,y-9,x+15,y+9),'#ffda90')
+arrow(467,1075,467,1110)
+txt(584,345,'Pinky',26,orange,1);txt(465,207,'Ring',25,navy,1)
+txt(45,1084,'Free end at wrist',26,orange,1)
+note(185,'1    Record the original position','Photograph the palm and the pinky side with a ruler\nin the same plane. Keep the wrist and camera fixed.',teal,770)
+note(372,'2    Start with the center row','Fit the cap without squeezing the foam. Take up slack.\nMark the cord at the wrist. Pull gently until you see\na small bend. Record the travel, then release.',teal,770)
+note(595,'3    Repeat with the offset row','Remove the cap to rethread it. Refit in the same place.\nUse the same travel and pull direction. Stop sooner\nif the line catches, the cap twists or foam dents.',teal,770)
+note(830,'4    Compare five trials per row','Measure the pinky-to-thumb gap and check return\nafter 10 seconds. Keep B only if the gap consistently\nshrinks without sticking or loss of reopening.',teal,770)
+txt(765,1068,'This checks inward bending only. The cord stays off the spool.\nLeave ring, thumb and middle-finger changes for later.',24,orange,1)
+for i,a in enumerate(pages,1):
+ a.save(f'retrofit-{i}.png');a.resize((600,476)).save(f'proof{i}.png')
+pages[0].save('Retrofit.pdf',save_all=True,append_images=pages[1:],resolution=150)
