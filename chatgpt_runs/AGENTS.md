@@ -1,0 +1,8 @@
+# DexKit project archive
+
+The user requested ongoing append-only publication of this project's research. At the end of each future DexKit task, append the new stage, code, results and research notes to the existing branch chatgpt-isef-log of aysharma2009/dexkit. Follow later user instructions if they change this request.
+
+* Fetch the current remote tip first. Keep all changes under chatgpt_runs/ and use a new numbered stage folder. Use one new commit per stage, oldest first. Include failed trials, errors, intermediate drafts and code, and update the changelog by appending. If a path changed, retain the prior version and save the new snapshot under the new stage. For a task that produces no files, append a short, factual stage note about the work completed without copying private chat.
+* Preserve all earlier content. Never delete, amend, squash, force-push, publish to a different branch or fork. If GitHub refuses write access, report it immediately. Verify the remote commit, changed paths and counts, then give the user the link, commit IDs, exclusions and any errors.
+* Exclude single files over 90,000,000 bytes, raw MOV or MP4 video, .env, .venv, __pycache__ directories and duplicate ZIPs verified against unpacked files. Append exact local paths, byte counts and reasons for exclusions to LARGE_FILES_INDEX.md. Avoid re-uploading unchanged prior stages. Never publish credentials.
+* Credit Dr. Jonathan P. King as creator of the baseline CMU DexKit hand. Distinguish reported history, simulations, proposed designs, hardware observations and human recognition evidence. Publishing is independent of hardware operation.
