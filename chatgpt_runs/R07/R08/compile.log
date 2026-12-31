@@ -1,0 +1,5 @@
+In file included from check.cpp:2:
+./dense.cpp:130:168: warning: non-void function does not return a value [-Wreturn-type]
+  130 |  atomic<int> index(0);thread th[6];for(auto &t:th)t=thread([&](){while(true){int k=index++;if(k>=jobs.size())break;run(jobs[k],f);}});for(auto&t:th)t.join();fclose(f);}
+      |                                                                                                                                                                        ^
+1 warning generated.

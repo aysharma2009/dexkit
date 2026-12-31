@@ -1,0 +1,17 @@
+n,layout,letter,waypoint,target_longitudinal_mm,target_transverse_mm,roll_only_longitudinal_error_mm,initial_shape_pass,possible_within_5mm
+7,206,J,0,0,0,0,True,1
+7,206,J,1,-30,0,30,True,0
+7,206,J,2,-40,10,40,True,0
+7,206,J,3,-30,24,30,True,0
+7,206,Z,0,0,0,0,True,1
+7,206,Z,1,0,32,0,True,1
+7,206,Z,2,-30,0,30,True,0
+7,206,Z,3,-30,32,30,True,0
+8,246,J,0,0,0,0,True,1
+8,246,J,1,-30,0,30,True,0
+8,246,J,2,-40,10,40,True,0
+8,246,J,3,-30,24,30,True,0
+8,246,Z,0,0,0,0,True,1
+8,246,Z,1,0,32,0,True,1
+8,246,Z,2,-30,0,30,True,0
+8,246,Z,3,-30,32,30,True,0
