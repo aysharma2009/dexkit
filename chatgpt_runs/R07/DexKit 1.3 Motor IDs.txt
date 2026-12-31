@@ -1,0 +1,194 @@
+Page 1
+==========================================================================
+====== 
+STEP 1: FOREARM ELECTRICAL 
+==========================================================================
+====== 
+ 
+Overview: 
+With the hand made, we need to set up the power source that will provide 
+power to the servo motors that control the hand, and also configure the 
+motors themselves so they talk to the software properly. 
+ 
+--------------------------------------------------------------------------
+------ 
+MATERIALS NEEDED FOR FOREARM ELECTRICAL 
+--------------------------------------------------------------------------
+------ 
+ 
+Gather the following materials for the next steps. DO NOT PLUG THE POWER 
+SUPPLY POWER CORD INTO ANY OUTLET UNTIL INSTRUCTED TO DO SO IN THE NEXT 
+STEPS. 
+ 
+ 
+--------------------------------------------------------------------------
+------ 
+
+Page 2
+PREPARE CABLES 
+--------------------------------------------------------------------------
+------ 
+ 
+1. Use the wire stripper to strip the two conductor wire's ends. 
+ 
+ 
+2. On one end of the two conductor wire, attach the red wire to the barrel 
+jack connector terminal labeled "+" and the black wire to the terminal 
+labeled "-". 
+ 
+3. VERIFY THE POWER CORD IS UNPLUGGED FROM ANY POWER SOURCE. Use the wire 
+stripper to strip the outer insulation and 3 inner wires of the power 
+supply power cord. 
+ 
+
+Page 3
+ 
+4. Slide one crimp connector over each wire on the two conductor cable and 
+the power supply power cable. Use the front part of the wire strippers to 
+press the crimp connectors into place. 
+
+Page 4
+ 
+ 
+
+Page 5
+5. ENSURE THE POWER SUPPLY POWER CORD IS UNPLUGGED BEFORE PROCEEDING. 
+Locate the power supply unit terminal block, and pull up on the plastic 
+door covering the screw terminals. The door should snap up. Loosen the 3 
+rightmost terminals with the screwdriver and insert the 3 conductors, with 
+each colored wire inserted to the correct terminal as shown in the image 
+below. Tighten each of the 3 screws securely. 
+Page 6
+ 
+ 
+
+Page 7
+6. Install the two conductor cable into the corresponding screw terminals 
+based on the image below. Make sure to unscrew each of the two terminals, 
+then insert each crimp connector, and then retighten each screw securely. 
+Fold the plastic door back down and push down until it clicks back into 
+place. 
+ 
+ 
+7. Locate the red switch on the side of the power supply unit. Ensure the 
+switch is set to "115". 
+ 
+
+Page 8
+ 
+--------------------------------------------------------------------------
+------ 
+ADJUSTING THE POWER SUPPLY 
+--------------------------------------------------------------------------
+------ 
+ 
+1. Verify the plastic door covering the screw terminals is fully closed 
+and all cable connections match the images in the previous step. Keep 
+hands away from the terminal block at all times when the power supply is 
+on. You may now plug the power cord into the wall. 
+ 
+2. The display on the top of the power supply should now display the 
+current voltage. Locate the orange knob to the left of the terminal block. 
+Turn the knob clockwise to increase the voltage or counterclockwise to 
+decrease the voltage. Use the knob until the display shows a voltage 
+between 6 and 7.4. 
+
+Page 9
+ 
+
+Page 10
+ 
+3. Use the digital multimeter on the DC voltage setting to check the true 
+voltage. Adjust the orange knob further until the readout on the screen of 
+the digital multimeter reads a value between 6 and 7.4V. It is normal for 
+the display built into the power supply to be slightly inaccurate. 
+Page 11
+ 
+
+Page 12
+ 
+--------------------------------------------------------------------------
+------ 
+SETTING THE MOTOR IDs 
+--------------------------------------------------------------------------
+------ 
+ 
+1. With the power supply output now properly adjusted, we are ready to 
+connect the other components. Connect the barrel jack plug to the servo 
+driver board, and plug the connector on a servo motor into the board. Then 
+connect the usb c cable to the servo driver board, and connect the board 
+to a computer with the Feetech software. 
+Page 13
+ 
+
+Page 14
+ 
+2. In the feetech software, select the correct COM port for the servo 
+driver board. If multiple devices are connected to your computer, you may 
+see more than one option in the dropdown. In this case, you will need to 
+try different COM ports until the next steps work. 
+ 
+ 
+3. Next, locate the baud rate drop down menu underneath the COM port 
+dropdown. Select "1000000". 
+
+Page 15
+ 
+ 
+4. Once the baud rate and COM port are set, click the "Open" button 
+underneath the "Timeout" dropdown. The text on the button should then 
+change to "Close". We are now ready to scan for motors. 
+
+Page 16
+ 
+ 
+5. Click the "Search" button. The button's text should change to "Stop". 
+If successful, you should see the motor's model number appear in the grid 
+underneath, with its current ID to the left. From the factory, the motor 
+is typically set to ID 1. Click the button again to stop searching once 
+the motor has been found. The button's text should revert back to 
+"Search". 
+
+Page 17
+ 
+ 
+6. Click on the motor's model number. A list of parameters should appear 
+in the space at the center of the screen. 
+
+Page 18
+ 
+ 
+7. On the top bar in the center screen, click the "Programming" tab. 
+Locate parameter number 5, "Main ID". Click this parameter. A menu to edit 
+this should appear in the lower right. 
+
+Page 19
+ 
+ 
+8. Click the box underneath "Main ID" in the lower right corner, and 
+update this value with the desired ID. 
+
+Page 20
+ 
+ 
+9. Once updated, click "Save". 
+
+Page 21
+ 
+ 
+10. A failure message will pop up, but the motor ID has been saved 
+successfully despite this. Click OK to dismiss this message. 
+
+Page 22
+ 
+ 
+11. Click the "Close" button under the "Timeout" menu on the left side of 
+the screen to close the port. The motor can now be unplugged from the 
+servo driver board. 
+ 
+12. Repeat steps 4-11 for all 13 motors. Once finished, each motor should 
+have a unique ID from 0 to 12. 
+ 
+ 
+ 
+ 

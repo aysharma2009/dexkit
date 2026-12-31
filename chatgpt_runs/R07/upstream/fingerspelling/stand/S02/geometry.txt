@@ -1,0 +1,7 @@
+All 7 stand meshes passed opposite edge pairing, positive signed volume and nonzero triangle checks.
+Tie rod bores: minimum projected edge radius above 3.38 along all through paths.
+Maximum original shell radius across collar height: 47.9500 mm.
+Minimum nominal faceted collar radial gap: 1.098 mm.
+Inside faces of towers at 52 mm from center vs 47.95 maximum shell half width.
+Deck top z=10, rear rotor z=34.2. Gap 24.2. Lower yoke opening 68 wide at rear.
+Bench bolt spacing 242 x 176. No physical or strength test performed.
