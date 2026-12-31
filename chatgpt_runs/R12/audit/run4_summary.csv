@@ -1,0 +1,8 @@
+letter,trials,status_OK,drift_over_50,max_drift_ticks,id0_commands,id1_commands,id2_commands,id3_commands,id4_commands,id5_commands,id6_commands,id7_commands,id8_commands,id9_commands,id10_commands,id11_commands,same_at_6_and_5
+B,10,10,1,53,0,0,0,0,0,0,0,0,0,5,0,10,False
+D,10,10,4,260,0,6,0,7,0,8,0,0,0,5,0,10,False
+F,10,10,2,136,0,0,0,0,0,0,0,9,0,5,0,10,False
+I,10,10,2,262,0,0,0,7,0,8,0,9,0,0,4,10,True
+O,10,10,0,4,0,6,0,7,0,8,0,9,0,5,0,10,False
+V,10,10,2,133,0,6,0,7,0,0,3,0,0,0,0,10,True
+S,10,10,2,133,0,6,0,7,0,8,0,9,0,0,0,10,True

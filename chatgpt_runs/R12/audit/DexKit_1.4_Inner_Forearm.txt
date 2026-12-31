@@ -1,0 +1,17 @@
+1 DexKit: Inner Forearm Assembly Servo Motor Prep The tendon motors consist of 12x Feetech HLS3620-C002 motors. After setting the motor IDs (see other document, FD1.9.8.3 software available here) from 1-12, begin assembly. Horn Installation Press the servo horn onto the spline and fasten with the included Phillips head screw. Repeat x12
+2 Pulley Prep The tendon channels may be partially closed depending on print quality. If necessary, open them up using a pin-vise and 1mm drill bit. Pulley Installation Install the pulley onto the servo horn using the included 4x phillips head screws Repeat for all 12 tendon servo motors and pulleys.
+3 Load Nut Carriers Load M4 square nuts into each of the nut carriers
+4 Slide Loaded Nut Carriers into Inner Forearm Parts Secure with tape
+5 Secure with tape
+6 Prepare Threaded Rods Thread an M4 hex nut approximately 6mm onto the threaded rod. Repeat x4
+7 Insert Threaded Rods Insert the threaded rods into the Rear Inner Forearm, matching the hex nuts with the hexagonal recesses.
+8 Insert Rods into Front Inner Forearm Insert the rods into the Front Inner Forearm, take care to orient it correctly to ensure alignment pins match those on the Rear Inner Forearm.
+9 Fasten Inner Forearm Structure Fasten the Inner Forearm Structure with 4x M4 Hex Nuts on the Front Inner Forearm. Begin with nuts finger tight and then tighten an extra half-turn with a wrench.
+10 Install Tendon Servo Motors Servo 12 Install the rearmost servo motor (ID: 12) using 4x 10mm M4 Button Head Screws Ensure the tri-color cable passes through the rear hole
+11 Servos 11-3 Install the next 9 tendon servo motors in the same way. Attach the black serial cable to each subsequent motor, lodging it into the space between motors.
+12 Install Hand Following completion of Hand fabrication Route Tendons and Sheaths Through Forearm Interface One by one, carefully route the tendons and sheaths through the channels in the Front Inner Forearm. Move the hand flush with the forearm interface surface. Fasten Hand to Forearm (Section View, Tendons not shown) Fasten the hand using 4x 20mm M4 Socket Head Cap Screws.
+13 Trim Sheaths One by one, carefully trim the sheaths so they are sub-flush with the interior forearm surface. Be careful not to cut the tendons. You may pull the tendons back through the sheaths before trimming if necessary. Prep Sheath Retainers If necessary, open up the tendon channels on both Sheath Retainers using a pin-vise with a 1mm bit
+14 Thread Tendons Through Sheath Retainers Thread tendons through Sheath Retainer. Use a Floss Leader to make things easier. Repeat for both Sheath Retainers.
+15 Fasten Sheath Retainers (Tendons and Sheaths not shown) Fasten Sheath Retainers to Inner Forearm using 2x 4mm M1.7 Round Head Tapping Screws on each Retainer
+16 Install Remaining Tendon Servos (Tendons not shown) Install Tendon Servos ID:2 and ID:1 the same way as before.
+17 Fixing Tendons to Pulleys Tendons route from the Sheath Retainer to their respective pulley. The pulley should have one screw removed. At the tangency point, the tendon should wrap around the pulley 1-2 times, and then insert into one of the channels. Pulling the tendon to the side, insert the screw half-way. Wrap the tendon around the screw 2-3 times in the clockwise (looking down) direction. Tighten the screw fully (if you wrap it in the correct direction, the tendon should go taught when the screw is tightened.
