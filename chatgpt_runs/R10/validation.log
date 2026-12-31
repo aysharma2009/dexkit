@@ -1,0 +1,9 @@
+PASS original R09 input hashes
+PASS 260 nominal R09 poses, all strict rule overlaps, 3,900 nearest neighbors, 101,400 matrix entries
+PASS all 600 structural-pair records have zero RMS
+PASS 172,800 dense finalists and 7,200 independent seed winners across 600 cells
+PASS all 120 strict nominal retuned restarts reproduce R09 commands and coordinates
+PASS all 600 R09 frozen comparisons and 806 failed policy-cell records
+PASS both D/O overlap filters and survival counts at all four tolerances
+PASS both plot formats
+PASS both RESULTS tables
