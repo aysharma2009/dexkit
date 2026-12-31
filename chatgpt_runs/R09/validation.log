@@ -1,0 +1,5 @@
+29952 complete search records, inactive inputs all zero
+28392 start records exactly repeated in pilot across 91 matching configurations
+449280 dense replays, 1797120 tolerance assessments
+Max R08 vs R09 position error (mm) 1.1457157353758233e-13
+PASS: candidate identities, margins, replay support, mount credit, ratios, gains and thresholds
